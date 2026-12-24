@@ -1,0 +1,27 @@
+option(
+    'battery',
+    type: 'string',
+    value: '',
+    description: 'Battery device name (e.g. BAT0); empty disables battery module',
+)
+
+option(
+  'hostname',
+  type: 'boolean',
+  value: false,
+  description: 'Enable hostname module',
+)
+
+option(
+  'volume',
+  type: 'boolean',
+  value: false,
+  description: 'Enable volume module via WirePlumber',
+)
+
+option(
+  'x11',
+  type: 'boolean',
+  value: false,
+  description: 'Update the X11 root window name instead of printing to stdout',
+)
