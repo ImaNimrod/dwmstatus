@@ -44,7 +44,7 @@ Modules can be enabled or disabled through Meson options.
 | Option | Type | Default | Description |
 | ------ | ---- | ------- | ----------- |
 | `battery` | string | `''` | Battery device name (e.g. `BAT0`). Empty string disables battery module. |
-| `hostname` | boolean | `false` | Enable hostname display. |
+| `hostname` | boolean | `false` | Enable hostname module. |
 | `volume` | boolean | `false` | Enable volume module through WirePlumber and PipeWire. |
 | `x11` | boolean | `false` | Update the X11 root window name directly instead of printing to stdout. |
 

@@ -3,7 +3,7 @@ project(
   'c',
   version: '1.0',
   default_options: [
-    'c_std=c23',
+    'c_std=gnu23',
     'warning_level=2',
     'optimization=2',
   ],
